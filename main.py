@@ -13,6 +13,7 @@ TARGET = Path("/output/entry.png")
 
 
 def main() -> None:
+    # The loaf leans, the robot beams: copy the picture exactly as baked.
     TARGET.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(PICTURE, TARGET)
     print(f"wrote {TARGET} ({TARGET.stat().st_size} bytes)")
